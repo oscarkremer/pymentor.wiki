@@ -55,32 +55,7 @@ Por último então, é possível encontrar a relação entre o último sistema d
 
 ![](http://latex2png.com/pngs/62f7e4562bc71b5063d414cfe0328f8e.png)
 
-\begin{equation}\label{eq:frame05-des}
-{}_{5}^{0}T = {}_{1}^{0}T {}_{5}^{1}T = 
-\begin{bmatrix}
-c_1  &  -s_1  &   0   &  0   \\
-s_1  &   c_1  &   0   &  0   \\
-0    &    0   &   1   &  0   \\
-0    &    0   &   0   &  1   \\
-\end{bmatrix}
-\begin{bmatrix}
-c_{234} c_5     &  - c_{234} s_5   & - s_{234}   &  c_2 L_2 + c_{23} L_3   \\
--s_5            &      -c_5        &     0       &      0                                \\
-  - s_{234}c_5  &   s_{234}s_5     &     0       &  -s_2 L_2 - s_{23} L_3  \\
-    0           &      0           &     0       &      1     \\
-\end{bmatrix}
-\end{equation}
-
-\begin{equation}\label{eq:frame05}
-{}_{5}^{0}T = 
-\begin{bmatrix}
-c_1 c_{234} c_5 + s_1 s_5 & -c_1 c_{234}s_5+s_1c_5 &-c_1s_{234} &c_1c_2 L_2+c_1c_{23}L_3   \\
-s_1 c_{234}c_5 -c_1 s_5 & -s_1 c_{234} s_5 -c_1 c_5 &  -s_1 s_{234} & s_1 c_2 L_2 + s_1c_{23}L_3 \\
-  - s_{234}c_5  &   s_{234}s_5     &     0       &  -s_2 L_2 - s_{23} L_3  \\
-    0           &      0           &     0       &      1     \\
-\end{bmatrix}
-\end{equation}
-
+![](http://latex2png.com/pngs/beb964ba52164a841f98183b4454155d.png)
 
 
 \chapter{Cinemática Inversa}
