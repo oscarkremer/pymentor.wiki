@@ -23,19 +23,7 @@ Que matricialmente pode ser encontrada sua definição por meio do seguinte dese
 
 ![](http://latex2png.com/pngs/d46b84a854ab7e82a0e73c162be34fae.png)
 
-$$
-    {}_{B}^{A}R_{XYZ}(\gamma, \beta, \alpha) = 
-\begin{bmatrix}
-    c\alpha c\beta  & -s\alpha  & c\alpha s\beta \\
-    s\alpha c\beta  &  c\alpha  & s\alpha s\beta \\
-       -s\beta      &    0      & c\beta         \\
-\end{bmatrix}
-\begin{bmatrix}
-       1   &     0    &  0  \\
-       0   & c\gamma  &  -s\gamma   \\
-       0   &    s\gamma     &  c\gamma\\
-\end{bmatrix}
-$$
+![](http://latex2png.com/pngs/55cf186c19054b50ec11393ee5c41745.png)
 
 \begin{equation}
 {}_{B}^{A}R_{XYZ}(\gamma, \beta, \alpha) = 
