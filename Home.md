@@ -58,7 +58,7 @@ Por último então, é possível encontrar a relação entre o último sistema d
 ![](http://latex2png.com/pngs/beb964ba52164a841f98183b4454155d.png)
 
 
-\chapter{Cinemática Inversa}
+# Cinemática Inversa 
 
 O conhecimento das matrizes de transformação de coordenadas permite realizar o desenvolvimento do processo de cinemática inversa do Mentor, permitindo assim que seja feito o desenvolvimento de (\ref{eq:inversa_cinematica1}). 
 
