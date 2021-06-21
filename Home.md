@@ -6,30 +6,11 @@ Welcome to the mentor wiki!
 
 ![](http://latex2png.com/pngs/713c1780982a4a9328056b38d087aba5.png)
 
-\begin{equation} \label{eq:pos}
-{}_{ }^{i-1}P_{iORG} = 
-\begin{bmatrix}
-    a_{i-1} \\
-   -\sin (\alpha_{i-1}) d_i\\
-  \cos (\alpha_{i-1}) d_i\\
-     1 
-\end{bmatrix}
-\end{equation}
+![](http://latex2png.com/pngs/dbd63a52c47206db09fcad397faf6728.png)
 
-\section{Definição da Matriz Inversa}
-\label{sec:2}
+Para encontrar a relação de transformação T  deve-se inverter a matriz em questão, encontrando a formulação que segue em (\ref{eq:inversa}).
 
-Para encontrar a relação de ${}_{i-1}^{i}T $ deve-se inverter a matriz em questão, encontrando a formulação que segue em (\ref{eq:inversa}).
-
-\begin{equation}\label{eq:inversa}
-[{}_{i}^{i-1}T]^{-1} ={}_{i-1}^{i}T
-\left[
-\begin{array}{c|c}
-    {}_{i}^{i-1}R^{T} & -{}_{i}^{i-1}R^{T}\textrm{   }{}_{}^{i-1}P_{iORG} \\ \hline
-    [0 \textrm{   } 0 \textrm{   } 0] & 1 \\
-\end{array}
-\right]
-\end{equation}
+![](http://latex2png.com/pngs/3c78d12c19b59cc15d3b7c371bf8bbd7.png)
 
 \section{X-Y-Z Fixed Angles}
 \label{sec:3}
