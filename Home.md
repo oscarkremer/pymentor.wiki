@@ -4,14 +4,7 @@ Welcome to the mentor wiki!
 
 <img src="https://bit.ly/3vLVmbZ" align="center" border="0" alt="{}_{i}^{i-1}R = \begin{bmatrix}    \cos(\theta_i)  & -\sin(\theta_i) & 0  \\    \sin(\theta_i) \cos(\alpha_{i-1})  & \cos(\theta_i) \cos(\alpha_{i-1}) & -\sin (\alpha_{i-1}) \\    \sin(\theta_i) \sin(\alpha_{i-1})  & \cos(\theta_i) \sin (\alpha_{i-1}) & \cos (\alpha_{i-1}) \end{bmatrix}" width="368" height="60" />
 
-\begin{equation} \label{eq:rot}
-{}_{i}^{i-1}R = 
-\begin{bmatrix}
-    \cos(\theta_i)  & -\sin(\theta_i) & 0  \\
-    \sin(\theta_i) \cos(\alpha_{i-1})  & \cos(\theta_i) \cos(\alpha_{i-1}) & -\sin (\alpha_{i-1}) \\
-    \sin(\theta_i) \sin(\alpha_{i-1})  & \cos(\theta_i) \sin (\alpha_{i-1}) & \cos (\alpha_{i-1}) 
-\end{bmatrix}
-\end{equation}
+![](http://latex2png.com/pngs/713c1780982a4a9328056b38d087aba5.png)
 
 \begin{equation} \label{eq:pos}
 {}_{ }^{i-1}P_{iORG} = 
@@ -637,84 +630,6 @@ Logo, o ângulo é encontrado de modo claro.
 
 Por último, o ângulo encontrado para a última junta será especificado por meio da multiplicação mostrada em (\ref{eq:cinematica_multi}):
 
-\begin{equation}
--s_1 r_{11} + c_1 r_{21} = - s_5
-\end{equation}
+![](http://latex2png.com/pngs/ffc6aa73eb52074a05ffad1382d5068b.png)
 
-\begin{equation}
 \theta_5 = \arcsin(s_1 r_{11} - c_1 r_{21})
-\end{equation}
-
-\chapter{Geração de Trajetória}
-A geração de trajetória é um passo importante na hora de criar o caminho que ligará dois pontos no espaço, podendo ser a posição inicial e a final - alvo, por exemplo. Uma das formas de criar uma função para ligar dois pontos é um polinômio interpolador. Esse tem a seguinte forma:
-\begin{equation}
-    p(x) = a_0 + a_1 x + a_2 x^2 + a_3 x^3 + ... + a_n x^n
-\end{equation}
-
-Genericamente o polinômio pode ter qualquer grau, mas, por questões computacionais, geralmente os termos são reduzidos.
-
-\section{Pontos e Condições Iniciais}
-
-Os polinômios que interpolam os valore das juntas são trajetórias de fácil geração para um robô, logo para encontrar estes se torna necessário que seja encontrado cada coeficiente do polinômio para, então, entender o comportamento da função. Então, como primeira observação, o número de pontos usados para gerar um polinômio não garante o seu grau, mas, necessariamente, há um mínimo de $n$ pontos para ter um polinômio de grau $n-1$.
-
-\begin{equation}
-    {O}_{p(x)} - 1 \le n_{pontos}
-\end{equation}
-
-Além de pontos como entradas, podemos ter, também, derivadas de ordem que não ultrapasse, nem seja igual ao grau do polinômio - até porque derivar a função até o seu grau resultaria em zero. 
-
-Utilizando o seguinte exemplo: 
-\begin{equation}
-    \theta(t_0) = \theta_0  \quad \theta(t_1) = \theta_1 \quad \theta(t_2) = \theta_2
-\end{equation}
-
-\begin{equation}
-    \theta(t) = a_0 + a_1 t + a_2 t^2
-\end{equation}
-
-A resolução será um sistema linear com a mesma ordem do polinômio:
-
-\begin{equation}
-    \theta_0(t_0) = a_0 + a_1 t_0 + a_2 t_0^2 + a_3 t_0^3
-\end{equation}
-
-\begin{equation}
-    \theta_1(t_1) = a_0 + a_1 t_1 + a_2 t_1^2 + a_3 t_1^3
-\end{equation}
-
-
-\begin{equation}
-    \dot{\theta_0(t_0)} = a_1 + 2 a_2 t_0 + 3 a_3 t_0^2
-\end{equation}
-
-\begin{equation}
-    \theta_1(t_1) = a_1 + 2a_2 t_1 + 3a_3 t_1^2
-\end{equation}
-
-
-O que resulta na seguinte matriz.
-
-\begin{equation}
-    \begin{bmatrix}
-1 & t_0 & t_0^2 & t_0^3\\
-1 & t_1 & t_1^2 & t_1^3\\
-0 & 1 & 2 t_0 & 3t_0^2\\
-0 & 1 & 2 t_1 & 3t_1^2\\
-\end{bmatrix}
-\begin{bmatrix}
-a_0 \\ a_1 \\ a_2 \\ a_3
-\end{bmatrix}
-=
-\begin{bmatrix}
-\theta_0\\\theta_1\\\dot{\theta_0}\\\dot{\theta_1}
-\end{bmatrix}
-\end{equation}
-
-Logo um polinômio pode ser definido completamente por 6 valores, sendo:
-
-$$
-(\theta_0,\theta_1, \dot{\theta_0}, \dot{\theta_1}, t_0, t_1)
-$$
-
-
-\section{Distância Percorrida}
