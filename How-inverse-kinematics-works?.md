@@ -1,1 +1,286 @@
-# Inverse Kinematics
+O conhecimento das matrizes de transformação de coordenadas permite realizar o desenvolvimento do processo de cinemática inversa do Mentor, permitindo assim que seja feito o desenvolvimento de (\ref{eq:inversa_cinematica1}). 
+
+
+$$
+{}_{5}^{0}T = {}_{1}^{0}T {}_{2}^{1}T  {}_{3}^{2}T  {}_{4}^{3}T  {}_{5}^{4}T 
+$$
+
+$$
+T^{0}_{5} = 
+\begin{bmatrix}
+r_{11} &  r_{12} &  r_{13}  &  p_x \\
+r_{21} &  r_{22} &  r_{23}  &  p_y \\
+r_{31} &  r_{32} &  r_{33}  &  p_z \\
+  0    &     0   &    0     &   1  \\
+\end{bmatrix}
+$$
+
+\begin{equation}\label{eq:inversa_cinematica1}
+[{}_{1}^{0}T]^{-1}  \textrm{   } {}_{5}^{0}T =  {}_{2}^{1}T  {}_{3}^{2}T  {}_{4}^{3}T  {}_{5}^{4}T = {}_{5}^{1}T 
+\end{equation}
+
+A inversa $[{}_{1}^{0}T]^{-1}$ pode ser encontrada por meio das matriz da seção anterior junto com a aplicação da relação \ref{eq:inversa}, que permite o desenvolvimento da relação como segue abaixo:
+
+$$
+\begin{bmatrix}
+ c_{1}  &  s_1  &  0  &  0 \\
+ -s_1   &  c_1  &  0  &  0 \\
+  0     &   0   &  1  &  0 \\
+  0     &   0   &  0  &  1 \\
+\end{bmatrix}
+\begin{bmatrix}
+r_{11}  &  r_{12}  &  r_{13}  &  p_x  \\
+r_{21}  &  r_{22}  &  r_{23}  &  p_y  \\
+r_{31}  &  r_{32}  &  r_{33}  &  p_z  \\
+  0     &    0     &    0     &   1   \\
+\end{bmatrix}
+=
+\begin{bmatrix}
+c_{234} c_5     &  - c_{234} s_5   & - s_{234}   &  c_2 L_2 + c_{23} L_3  \\
+-s_5            &      -c_5        &     0       &     0                  \\
+  - s_{234}c_5  &   s_{234}s_5     &     0       & -s_2 L_2 - s_{23} L_3  \\
+    0           &      0           &     0       &     1                  \\
+\end{bmatrix}
+$$
+
+Por meio da formulação obtém-se a seguinte igualdade para desenvolver:
+
+\begin{equation} \label{eq:inversa1}
+-s_1 p_x + c_1 p_y = 0 
+\end{equation}
+
+Com transformações trigonométricas de modo a obter $p_x = \rho \cos \phi$ e $p_y = \rho \sin \phi $ e as definições (\ref{eq:relacaotrig1}) e \ref{eq:relacaotrig2}) adquire-se (\ref{eq:inversa1})
+
+\begin{equation} \label{eq:relacaotrig1}
+    \rho = \sqrt{p_{x}^2 + p_{y}^2}
+\end{equation}
+
+\begin{equation} \label{eq:relacaotrig2}
+    \phi = \arctan{\frac{p_{y}}{p_{x}}}
+\end{equation}
+
+\begin{equation}
+c_1 s \phi - s_1 c \phi = 0 
+\end{equation}
+
+Com a propriedade do seno da diferença dos ângulos obtém-se então:
+
+\begin{equation} 
+\sin(\phi - \theta_1) = 0 
+\end{equation}
+
+E também,
+
+\begin{equation} 
+\cos(\phi - \theta_1) = 1 
+\end{equation}
+
+\begin{equation}
+\phi - \theta_1 = n\pi 
+\end{equation}
+
+Com o uso de (\ref{eq:relacaotrig2}) tem-se a formulação para a primeira junta. 
+
+\begin{equation}\label{eq:inversa1}
+\theta_1 = \arctan\Big(\frac{p_y}{p_x}\Big) - n\pi
+\end{equation}
+
+Ao utilizar-se agora a relação que define o posicionamento no eixo X e visto que o valor do ângulo $\theta_1$ fora encontrado:
+
+\begin{equation} \label{eq:inversa2}
+c_1 p_x  + s_1 p_y = c_2 L_2 + c_{23} L_3
+\end{equation}
+
+Junto com a relação para a coordenada $p_z$:
+
+\begin{equation} \label{eq:inversa3}
+- p_z = s_2 L_2 + s_{23}L_3 
+\end{equation}
+
+Eleva-se ambas relações ao quadrado e desenvolve-se:
+
+\begin{equation} \label{eq:inversa4}
+c_{1}^{2}p_{x}^{2} + 2 c_{1}s_{1}p_{x}p_{z} + s_{1}^{2}p_{y}^{2} = c_{2}^{2}L_{2}^{2}  + 2 c_{2} c_{23} L_{2} L_{3} + c_{23}^{2}L_{3}^{2} 
+\end{equation}
+
+\begin{equation} \label{eq:inversa5}
+p_{z}^{2} = s_{2}^{2}L_{2}^{2} + 2 s_{2} s_{23} L_{2} L_{3} +  s_{23}^{2}L_{3}^{2}   
+\end{equation}
+
+Com a definição (\ref{eq:inversa1}) o desenvolvimento segue com:
+
+$$
+s_{1}^{2} p_{x}^{2} - 2 c_1 s_1 p_x p_y + c_{1}^{2} p_{y}^{2} = 0 
+$$
+
+Com a soma das últimas relações definidas torna-se fácil a conclusão para que seja encontrado $\theta_3$ 
+
+\begin{equation}
+p_{x}^{2} + p_{y}^{2} + p_{z}^{2} = L_{2}^{2} + L_{3}^{2} + 2 c_3 L_2 L _3 
+\end{equation}
+
+\begin{equation}
+\theta_3  = \arccos\Big(\frac{p_{x}^{2} + p_{y}^{2} + p_{z}^{2} - L_{2}^{2} - L_{3}^{2}}{2 L_2 L _3 }\Big) 
+\end{equation}
+
+\begin{equation}\label{eq:inversa6}
+[{}_{3}^{0}T]^{-1} \textrm{  } {}_{5}^{0}T  =
+\begin{bmatrix}
+c_4 c_5  &  -c_4 s_5  &  -s_4   &  L_3 \\
+s_4  c_5 &  -s_4 s_5  &   c_4   &   0  \\
+  -s_5   &      -c_5  &    0    &   0  \\
+    0    &      0     &    0    &   1  \\
+\end{bmatrix}
+\end{equation}
+
+A matriz ${}_{3}^{0}T$ pode ser encontrada por meio da multiplicação ${}_{1}^{0}T {}_{2}^{1}T {}_{3}^{2}T$, como segue abaixo:
+
+$$
+{}_{3}^{0}T = 
+\begin{bmatrix}
+c_1  &  -s_1  &   0   &  0   \\
+s_1  &   c_1  &   0   &  0   \\
+0    &    0   &   1   &  0   \\
+0    &    0   &   0   &  1   \\
+\end{bmatrix}
+\begin{bmatrix}
+c_2  &   -s_2  &  0  &     0  \\
+  0  &    0    &  1  &     0  \\
+-s_2 &  -c_2   &  0  &     0  \\
+0    &    0    &  0  &     1  \\
+\end{bmatrix}   
+\begin{bmatrix}
+c_3 & -s_3  &   0  &  L_2 \\
+s_3 &  c_3  &   0  &   0  \\
+ 0  &   0   &   1  &   0  \\
+ 0  &   0   &   0  &   1  \\
+\end{bmatrix}
+$$
+
+$$
+{}_{3}^{0}T = 
+\begin{bmatrix}
+c_1  &  -s_1  &   0   &  0   \\
+s_1  &   c_1  &   0   &  0   \\
+0    &    0   &   1   &  0   \\
+0    &    0   &   0   &  1   \\
+\end{bmatrix}
+\begin{bmatrix}
+c_{23}  &   -s_{23} &  0  &  c_2 L_2  \\
+  0     &     0     &  1  &     0  \\
+-s_{23} &  -c_{23}  &  0  &  -s_2 L_2  \\
+0    &    0    &  0  &     1  \\
+\end{bmatrix}   
+$$
+
+$$
+{}_{3}^{0}T = 
+\begin{bmatrix}
+c_1 c_{23}  &  -c_1 s_{23}  &   -s_1   & c_1 c_2 L_2  \\
+s_1 c_{23}  &   -s_1 s_{23}  &   c_1   &  s_1 c_2 L_2   \\
+-s_{23}    &    -c_{23}   &    0    &  -s_2 L_2   \\
+0    &    0   &   0   &  1   \\
+\end{bmatrix}
+$$
+
+$$
+[{}_{3}^{0}T]^{-1} = 
+\begin{bmatrix}
+c_1 c_{23}  &   s_1 c_{23}  &   -s_{23}   & -c_3 L_2   \\
+-c_1 s_{23} &   -s_1 s_{23} &   -c_{23}   & s_{3}L_{2}  \\
+-s_1        &    c_1        &     0       &    0       \\
+0           &    0          &     0       &    1       \\
+\end{bmatrix}
+$$
+
+Ao retornar para a relação (\ref{eq:inversa6}) desenvolve-se então do seguinte modo:
+
+\begin{equation}\label{eq:cinematica_multi}
+\begin{bmatrix}
+c_1 c_{23}  &   s_1 c_{23}  &   -s_{23}   & -c_3 L_2   \\
+-c_1 s_{23} &   -s_1 s_{23} &   -c_{23}   & s_{3}L_{2}  \\
+-s_1        &    c_1        &     0       &    0       \\
+0           &    0          &     0       &    1       \\
+\end{bmatrix}
+\begin{bmatrix}
+r_{11}  &  r_{12}  &  r_{13}  &  p_x  \\
+r_{21}  &  r_{22}  &  r_{23}  &  p_y  \\
+r_{31}  &  r_{32}  &  r_{33}  &  p_z  \\
+  0     &    0     &    0     &   1   \\
+\end{bmatrix}
+=
+\begin{bmatrix}
+c_4 c_5  &  -c_4 s_5  &  -s_4   &  L_3 \\
+s_4  c_5 &  -s_4 s_5  &   c_4   &   0  \\
+  -s_5   &      -c_5  &    0    &   0  \\
+    0    &      0     &    0    &   1  \\
+\end{bmatrix}
+\end{equation}
+
+Efetua-se as multiplicações referentes as posições $p_x$ e $p_y$ da matriz e assim são obtidas o par de equações a seguir.
+
+\begin{equation}\label{eq:angulo23cos}
+    c_{23}(c_1 p_x + s_1  p_y)   -s_{23} p_z -c_3 L_2 = L_3
+\end{equation}
+
+\begin{equation}
+    -c_1 s_{23} p_x - s_1 s_{23} p_y - c_{23} p_z+ s_3 L_2 = 0
+\end{equation}
+
+Resolve-se o sistema o como variáveis de interesse $c_{23}$ e $s_{23}$, obtendo-se assim $\theta_2 + \theta_3$.
+
+\begin{equation}
+   c_{23} =  \frac{-c_1 s_{23} p_x - s_1 s_{23} p_y  + s_3 L_2}{p_z}
+\end{equation}
+
+Substituindo em (\ref{eq:angulo23cos}):
+
+\begin{equation}
+c_{23}(c_1 p_x + s_1  p_y)   -s_{23} p_z -c_3 L_2 = L_3 
+\end{equation}
+
+\begin{equation}
+ \Big(  \frac{-c_1 s_{23} p_x - s_1 s_{23} p_y  + s_3 L_2}{p_z}  \Big)(c_1 p_x + s_1  p_y)   -s_{23} p_z -c_3 L_2 = L_3 
+\end{equation}
+
+$$
+    (-c_1 s_{23} p_x - s_1 s_{23} p_y  + s_3 L_2)(c_1 p_x + s_1  p_y)   -s_{23} p_{z}^{2} - c_3 L_2 p_z = p_z L_3
+$$
+
+$$
+(-s_{23} (c_1 p_x + s_1 p_y)  + s_3 L_2)(c_1 p_x + s_1  p_y)   -s_{23} p_{z}^{2} - c_3 L_2 p_z = p_z L_3
+$$
+
+$$
+-s_{23} (c_1 p_x + s_1 p_y)^{2}  + s_3 L_2(c_1 p_x + s_1  p_y)   -s_{23} p_{z}^{2} - c_3 L_2 p_z = p_z L_3
+$$
+
+$$
+s_{23} (c_1 p_x + s_1 p_y)^{2}   + s_{23} p_{z}^{2} = - c_3 L_2 p_z - p_z L_3  + s_3 L_2(c_1 p_x + s_1  p_y) 
+$$
+
+$$
+s_{23} = \frac{(-c_3 L_2 - L_3)p_z + s_3 L_2(c_1 p_x + s_1  p_y)}{ (c_1 p_x + s_1 p_y)^{2}   +  p_{z}^{2}} 
+$$
+
+\begin{equation}
+  \theta_2 + \theta_3 =  \arcsin\Big( \frac{(-c_3 L_2 - L_3)p_z + s_3 L_2(c_1 p_x + s_1  p_y)}{ (c_1 p_x + s_1 p_y)^{2}   +  p_{z}^{2}}\Big)
+\end{equation}
+
+Para encontrar os dois últimos ângulo se tornam essenciais as informações de orientação do robô, pressupõem-se então que estas são conhecidas e prossegue-se para a etapa final da resolução da cinemática inversa. 
+
+$$
+c_1 c_{23} r_{13} + s_1 c_{23} r_{23} - s_{23} r_{33}  = -s_4
+$$
+
+Logo, o ângulo é encontrado de modo claro. 
+
+\begin{equation}
+\theta_4 = \arcsin(s_{23} r_{33} -c_1 c_{23} r_{13} - s_1 c_{23} r_{23} )
+\end{equation}
+
+Por último, o ângulo encontrado para a última junta será especificado por meio da multiplicação mostrada em (\ref{eq:cinematica_multi}):
+
+![](http://latex2png.com/pngs/ffc6aa73eb52074a05ffad1382d5068b.png)
+
+\theta_5 = \arcsin(s_1 r_{11} - c_1 r_{21})
