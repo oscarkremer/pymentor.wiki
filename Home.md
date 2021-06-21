@@ -17,30 +17,11 @@ Para encontrar a relação de transformação T  deve-se inverter a matriz em qu
 
 Ao considerar um sistema de coordenadas arbitrário $B$ que tenha a mesma orientação do $A$, ao movimentar $B$ com um ângulo $\gamma$ em $X_A$, com um ângulo $\beta$ em $Y_A$ e um $\alpha$ em $Z_A$, adquire-se então a seguinte matriz equivalente para transformação rotacional:
 
-\begin{equation}\label{eq:xyz_fixed}
-   {}_{B}^{A}R_{XYZ}(\gamma, \beta, \alpha) = R_{Z}( \alpha)R_{Y}(\beta)R_{X}(\gamma)
-\end{equation}
+![](http://latex2png.com/pngs/f63877cc549120fe94fd21ed4e471434.png)
 
 Que matricialmente pode ser encontrada sua definição por meio do seguinte desenvolvimento que segue:
 
-$$
-    {}_{B}^{A}R_{XYZ}(\gamma, \beta, \alpha) = 
-       \begin{bmatrix}
-    c\alpha  & -s\alpha & 0  \\
-    s\alpha  & c\alpha  & 0   \\
-       0     &    0     & 1\\
-\end{bmatrix}
-       \begin{bmatrix}
-    c\beta &  0   & s\beta  \\
-       0   &  1   & 0   \\
-    -s\beta &  0   & c\beta\\
-\end{bmatrix}
-       \begin{bmatrix}
-       1   &     0    &  0  \\
-       0   & c\gamma  &  -s\gamma   \\
-       0   &    s\gamma     &  c\gamma\\
-\end{bmatrix}
-$$
+![](http://latex2png.com/pngs/d46b84a854ab7e82a0e73c162be34fae.png)
 
 $$
     {}_{B}^{A}R_{XYZ}(\gamma, \beta, \alpha) = 
