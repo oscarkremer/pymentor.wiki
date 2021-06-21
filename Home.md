@@ -1,6 +1,8 @@
 Welcome to the mentor wiki!
 
-<img src="https://bit.ly/3cZysqU" align="center" border="0" alt="{}_{i}^{i-1}T = \begin{bmatrix}    \cos(\theta_i)  & -\sin(\theta_i) & 0 & a_{i-1} \\    \sin(\theta_i) \cos(\alpha_{i-1})  & \cos(\theta_i) \cos(\alpha_{i-1}) & -\sin (\alpha_{i-1}) & -\sin (\alpha_{i-1}) d_i\\    \sin(\theta_i) \sin(\alpha_{i-1})  & \cos(\theta_i) \sin (\alpha_{i-1}) & \cos (\alpha_{i-1}) & \cos (\alpha_{i-1}) d_i\\    0 & 0 & 0 & 1 \end{bmatrix}" width="465" height="79" />
+<img src="https://bit.ly/3cZysqU" align="center" border="0" alt="{}_{i}^{i-1}T = \begin{bmatrix}    \cos(\theta_i)  & -\sin(\theta_i) & 0 & a_{i-1} \\    \sin(\theta_i) \cos(\alpha_{i-1})  & \cos(\theta_i) \cos(\alpha_{i-1}) & -\sin (\alpha_{i-1}) & -\sin (\alpha_{i-1}) d_i\\    \sin(\theta_i) \sin(\alpha_{i-1})  & \cos(\theta_i) \sin (\alpha_{i-1}) & \cos (\alpha_{i-1}) & \cos (\alpha_{i-1}) d_i\\    0 & 0 & 0 & 1 \end{bmatrix}" width="465" height="79"/>
+
+<img src="https://bit.ly/3vLVmbZ" align="center" border="0" alt="{}_{i}^{i-1}R = \begin{bmatrix}    \cos(\theta_i)  & -\sin(\theta_i) & 0  \\    \sin(\theta_i) \cos(\alpha_{i-1})  & \cos(\theta_i) \cos(\alpha_{i-1}) & -\sin (\alpha_{i-1}) \\    \sin(\theta_i) \sin(\alpha_{i-1})  & \cos(\theta_i) \sin (\alpha_{i-1}) & \cos (\alpha_{i-1}) \end{bmatrix}" width="368" height="60" />
 
 \begin{equation} \label{eq:rot}
 {}_{i}^{i-1}R = 
