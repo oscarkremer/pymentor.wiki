@@ -1,7 +1,5 @@
 Welcome to the mentor wiki!
 
-<img src="https://bit.ly/3cZysqU" align="center" border="0" alt="{}_{i}^{i-1}T = \begin{bmatrix}    \cos(\theta_i)  & -\sin(\theta_i) & 0 & a_{i-1} \\    \sin(\theta_i) \cos(\alpha_{i-1})  & \cos(\theta_i) \cos(\alpha_{i-1}) & -\sin (\alpha_{i-1}) & -\sin (\alpha_{i-1}) d_i\\    \sin(\theta_i) \sin(\alpha_{i-1})  & \cos(\theta_i) \sin (\alpha_{i-1}) & \cos (\alpha_{i-1}) & \cos (\alpha_{i-1}) d_i\\    0 & 0 & 0 & 1 \end{bmatrix}" width="465" height="79"/>
-
 <img src="https://bit.ly/3vLVmbZ" align="center" border="0" alt="{}_{i}^{i-1}R = \begin{bmatrix}    \cos(\theta_i)  & -\sin(\theta_i) & 0  \\    \sin(\theta_i) \cos(\alpha_{i-1})  & \cos(\theta_i) \cos(\alpha_{i-1}) & -\sin (\alpha_{i-1}) \\    \sin(\theta_i) \sin(\alpha_{i-1})  & \cos(\theta_i) \sin (\alpha_{i-1}) & \cos (\alpha_{i-1}) \end{bmatrix}" width="368" height="60" />
 
 ![](http://latex2png.com/pngs/713c1780982a4a9328056b38d087aba5.png)
@@ -25,16 +23,7 @@ Que matricialmente pode ser encontrada sua definição por meio do seguinte dese
 
 ![](http://latex2png.com/pngs/55cf186c19054b50ec11393ee5c41745.png)
 
-\begin{equation}
-{}_{B}^{A}R_{XYZ}(\gamma, \beta, \alpha) = 
-\begin{bmatrix}
-    c\alpha c\beta  &  c\alpha s\beta s\gamma - s\alpha c\gamma  & c\alpha s\beta c\gamma + s\alpha s\gamma \\
-    s\alpha c\beta  &  s\alpha s\beta s\gamma + c\alpha c\gamma  & s\alpha s\beta c\gamma - c\alpha s\gamma \\
-       -s\beta      &                   c\beta s\gamma           &                 c\beta  c\gamma          \\
-\end{bmatrix}
-\end{equation}
-
-\chapter{Cinemática Direta}
+![](http://latex2png.com/pngs/19529358ae0bc41aac65a6870c5825f8.png)
 
 Ao retirar medidas do robô Mentor encontra-se os parâmetros de Denavit-Hartenberg que seguem, para os eixos que foram posicionados de acordo com a imagem que segue em anexo. (colocar imagem em anexo)
 
