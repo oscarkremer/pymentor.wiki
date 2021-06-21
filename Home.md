@@ -45,128 +45,15 @@ Ao retirar medidas do robô Mentor encontra-se os parâmetros de Denavit-Hartenb
 
 Algumas matrizes serão de grande interesse para desenvolver a álgebra da cinemática inversa, por isso encontra-se as relações entre os sistema de coordenadas final e os intermediários. Para isto, segue o desenvolvimento. 
 
-\begin{equation}
-{}_{5}^{1}T = {}_{2}^{1}T {}_{3}^{2}T {}_{4}^{3}T {}_{5}^{4}T
-\end{equation}
+![](http://latex2png.com/pngs/1a6b2c1b4c4b0662a7110a81b65020ed.png)
 
-
-$$
-{}_{5}^{1}T = 
-\begin{bmatrix}
-c_2  &   -s_2  &  0  &     0  \\
-  0  &    0    &  1  &     0  \\
--s_2 &  -c_2   &  0  &     0  \\
-0    &    0    &  0  &     1  \\
-\end{bmatrix} 
-\begin{bmatrix}
-c_3 & -s_3  &   0  &  L_2 \\
-s_3 &  c_3  &   0  &   0  \\
- 0  &   0   &   1  &   0  \\
- 0  &   0   &   0  &   1  \\
-\end{bmatrix}
-\begin{bmatrix}
-c_4  &  -s_4    &   0    &   L_3           \\
-s_4  &   c_4    &   0    &   0   \\
- 0   &    0     &   1    &   0  \\
- 0   &    0     &   0    &   1            \\
-\end{bmatrix}
-\begin{bmatrix}
-c_5    &  -s_5  &  0  &    0   \\ 
- 0     &   0    &  1  &    0   \\   
-- s_5  &  -c_5  &  0  &    0     \\
-  0    &    0   &  0  &    1     \\
-\end{bmatrix}
-$$
-
-$$
-{}_{5}^{1}T =
-\begin{bmatrix}
-c_2  &   -s_2  &  0  &     0  \\
-  0  &    0    &  1  &     0  \\
--s_2 &  -c_2   &  0  &     0  \\
-0    &    0    &  0  &     1  \\
-\end{bmatrix} 
-\begin{bmatrix}
-c_3 & -s_3  &   0  &  L_2 \\
-s_3 &  c_3  &   0  &   0  \\
- 0  &   0   &   1  &   0  \\
- 0  &   0   &   0  &   1  \\
-\end{bmatrix}
-\begin{bmatrix}
-c_4 c_5  &  -c_4 s_5  &  -s_4   &     L_3  \\
-s_4  c_5 &  -s_4 s_5  &   c_4   &      0   \\
-  -s_5   &      -c_5  &    0    &      0   \\
-    0    &      0     &    0    &      1   \\
-\end{bmatrix}
-$$
 
 Onde o que fora desenvolvido, a matriz à direita, é definida como:
 
-\begin{equation}
-{}_{5}^{3}T = 
-\begin{bmatrix}
-c_4 c_5  &  -c_4 s_5  &  -s_4   &  L_3 \\
-s_4  c_5 &  -s_4 s_5  &   c_4   &   0  \\
-  -s_5   &      -c_5  &    0    &   0  \\
-    0    &      0     &    0    &   1  \\
-\end{bmatrix}
-\end{equation}
-
-$$
-{}_{5}^{2}T = 
-\begin{bmatrix}
-c_2  &   -s_2  &  0  &     0  \\
-  0  &    0    &  1  &     0  \\
--s_2 &  -c_2   &  0  &     0  \\
-0    &    0    &  0  &     1  \\
-\end{bmatrix} 
-\begin{bmatrix}
-c_3 c_4 c_5 - s_3 s_4  c_5  & - c_3 c_4 s_5 + s_3 s_4 s_5   & -c_3 s_4 - s_3 c_4    &  L_2  + c_3L_3   \\
- s_3 c_4 c_5 + c_3 s_4 c_5  &  - s_3 c_4 s_5 - c_3 s_4 s_5  &   c_3 c_4 - s_3 s_4   &  s_3 L_3  \\
-  -s_5                      &      -c_5                     &          0            &       0     \\
-    0                       &               0               &          0            &       1     \\
-\end{bmatrix}
-$$
-
-Por meio de simplificações trigonométricas antes de prosseguir com o desenvolvimento, tem-se então:
-
-\begin{equation}
-{}_{5}^{2}T = 
-\begin{bmatrix}
-c_{34} c_5   &  - c_{34} s_5 & -s_{34} &  L_2 + c_3L_3   \\
-s_{34}c_5   &  - s_{34} s_5  &   c_{34}   &  s_3 L_3  \\
-  -s_5   &      -c_5  &    0    &      0     \\
-    0    &      0     &    0    &      1     \\
-\end{bmatrix}
-\end{equation}
 
 Por último então, é possível encontrar a relação entre o último sistema de coordenada e o primeira junta rotacional do Mentor, definida em \ref{eq:frame15} e também em relação ao sistema fixo posicionado na parte superior do cilindro da base. 
 
-$$
-{}_{5}^{1}T = 
-\begin{bmatrix}
-c_2  &   -s_2  &  0  &     0  \\
-  0  &    0    &  1  &     0  \\
--s_2 &  -c_2   &  0  &     0  \\
-0    &    0    &  0  &     1  \\
-\end{bmatrix} 
-\begin{bmatrix}
-c_{34} c_5   &  - c_{34} s_5 & -s_{34} &  L_2 + c_3L_3   \\
-s_{34}c_5   &  - s_{34} s_5  &   c_{34}   &  s_3 L_3 \\
-  -s_5   &      -c_5  &    0    &      0     \\
-    0    &      0     &    0    &      1     \\
-\end{bmatrix}
-$$
-
-\begin{equation}\label{eq:frame15}
-{}_{5}^{1}T = 
-\begin{bmatrix}
-c_{234} c_5     &  - c_{234} s_5   & - s_{234}   &  c_2 L_2 + c_{23} L_3   \\
--s_5            &      -c_5        &     0       &      0                                \\
-  - s_{234}c_5  &   s_{234}s_5     &     0       &  -s_2 L_2 - s_{23} L_3  \\
-    0           &      0           &     0       &      1     \\
-\end{bmatrix}
-\end{equation}
+![](http://latex2png.com/pngs/62f7e4562bc71b5063d414cfe0328f8e.png)
 
 \begin{equation}\label{eq:frame05-des}
 {}_{5}^{0}T = {}_{1}^{0}T {}_{5}^{1}T = 
