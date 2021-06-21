@@ -22,21 +22,14 @@ Que matricialmente pode ser encontrada sua definição por meio do seguinte dese
 
 Ao retirar medidas do robô Mentor encontra-se os parâmetros de Denavit-Hartenberg que seguem, para os eixos que foram posicionados de acordo com a imagem que segue em anexo. (colocar imagem em anexo)
 
-\begin{table}[!htb]
-    \centering
-    \begin{tabular}{c|c|c|c|c}
         $i$ & $\alpha_{i-1}$ & $a_{i-1}$ & $d_{i}$  & $\theta_{i}$ \\ \hline
          1  & $0$º           &  $0$      &  $0$     & $\theta_{1}$ \\ \hline
          2  & $-90$º         & $0$       &  $0$     & $\theta_{2}$ \\ \hline
          3  & $0$º           & $L_2$     &  $0$     & $\theta_{3}$ \\ \hline
          4  & $0$º           & $L_3$     &  $0$     & $\theta_{4}$ \\ \hline
          5  & $-90$º         & $0$       &  $0$     & $\theta_{5}$ \\ \hline
-    \end{tabular}
-    \caption{Parâmetros de Denavit-Hartenberg para robô Mentor}
-    \label{tab:my_label}
-\end{table}
 
-| *i* |  \alpha  |  Segundo cabeçalho  |  Segundo cabeçalho  |  Segundo cabeçalho  |
+| *i* |  alpha(*i-1*)  |  a(*i-1*)  |  d(*i*)  | theta_i  |
 | ------------------- | ------------------- |  -----------------  |  -----------------  |  -----------------  |
 |  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |
 |  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |
