@@ -22,19 +22,15 @@ Que matricialmente pode ser encontrada sua definição por meio do seguinte dese
 
 Ao retirar medidas do robô Mentor encontra-se os parâmetros de Denavit-Hartenberg que seguem, para os eixos que foram posicionados de acordo com a imagem que segue em anexo. (colocar imagem em anexo)
 
-        $i$ & $\alpha_{i-1}$ & $a_{i-1}$ & $d_{i}$  & $\theta_{i}$ \\ \hline
-         1  & $0$º           &  $0$      &  $0$     & $\theta_{1}$ \\ \hline
-         2  & $-90$º         & $0$       &  $0$     & $\theta_{2}$ \\ \hline
-         3  & $0$º           & $L_2$     &  $0$     & $\theta_{3}$ \\ \hline
-         4  & $0$º           & $L_3$     &  $0$     & $\theta_{4}$ \\ \hline
-         5  & $-90$º         & $0$       &  $0$     & $\theta_{5}$ \\ \hline
-
-| *i* |  alpha(*i-1*)  |  a(*i-1*)  |  d(*i*)  | theta_i  |
+| *i* |  alpha(*i-1*)  |  a(*i-1*)  |  d(*i*)  | theta(*i*)  |
 | ------------------- | ------------------- |  -----------------  |  -----------------  |  -----------------  |
-|  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |
-|  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |  Célula de conteúdo |
+|  1 |  0º |  0 |  0 |  theta<sub>1</sub> |
+|  2 |  -90º | 0 |  0 |  theta<sub>1</sub> |
+|  3 |  0º |  L_2 |  0 |  theta<sub>1</sub> |
+|  4 |  0º |  L_3 |  0 |  theta<sub>1</sub> |
+|  5 |  -90º |  0 |  0 |  theta<sub>1</sub> |
 
-Ao utilizar estes valores na relação \ref{eq:transf} encontra-se as matrizes de transformação do robô, abaixo seguem as mesmas devidamente representadas, uma observação, é que o sistema de coordenada zero fora posicionado junto ao sistema de coordenada 1, e os sistemas 4 e 5 foram posicionados de modo a se sobrepor, com intenção de facilitar o desenvolvimento matemático da cinemática inversa.
+<sub>subscript</sub> text.Ao utilizar estes valores na relação \ref{eq:transf} encontra-se as matrizes de transformação do robô, abaixo seguem as mesmas devidamente representadas, uma observação, é que o sistema de coordenada zero fora posicionado junto ao sistema de coordenada 1, e os sistemas 4 e 5 foram posicionados de modo a se sobrepor, com intenção de facilitar o desenvolvimento matemático da cinemática inversa.
 
 ![](http://latex2png.com/pngs/556aec6c5f68c848f9690c54fcb06003.png)
 
