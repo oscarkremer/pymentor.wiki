@@ -1,7 +1,5 @@
 Welcome to the mentor wiki!
 
-<img src="https://bit.ly/3vLVmbZ" align="center" border="0" alt="{}_{i}^{i-1}R = \begin{bmatrix}    \cos(\theta_i)  & -\sin(\theta_i) & 0  \\    \sin(\theta_i) \cos(\alpha_{i-1})  & \cos(\theta_i) \cos(\alpha_{i-1}) & -\sin (\alpha_{i-1}) \\    \sin(\theta_i) \sin(\alpha_{i-1})  & \cos(\theta_i) \sin (\alpha_{i-1}) & \cos (\alpha_{i-1}) \end{bmatrix}" width="368" height="60" />
-
 ![](http://latex2png.com/pngs/713c1780982a4a9328056b38d087aba5.png)
 
 ![](http://latex2png.com/pngs/dbd63a52c47206db09fcad397faf6728.png)
@@ -9,9 +7,6 @@ Welcome to the mentor wiki!
 Para encontrar a relação de transformação T  deve-se inverter a matriz em questão, encontrando a formulação que segue em (\ref{eq:inversa}).
 
 ![](http://latex2png.com/pngs/3c78d12c19b59cc15d3b7c371bf8bbd7.png)
-
-\section{X-Y-Z Fixed Angles}
-\label{sec:3}
 
 Ao considerar um sistema de coordenadas arbitrário $B$ que tenha a mesma orientação do $A$, ao movimentar $B$ com um ângulo $\gamma$ em $X_A$, com um ângulo $\beta$ em $Y_A$ e um $\alpha$ em $Z_A$, adquire-se então a seguinte matriz equivalente para transformação rotacional:
 
@@ -43,93 +38,16 @@ Ao retirar medidas do robô Mentor encontra-se os parâmetros de Denavit-Hartenb
 
 Ao utilizar estes valores na relação \ref{eq:transf} encontra-se as matrizes de transformação do robô, abaixo seguem as mesmas devidamente representadas, uma observação, é que o sistema de coordenada zero fora posicionado junto ao sistema de coordenada 1, e os sistemas 4 e 5 foram posicionados de modo a se sobrepor, com intenção de facilitar o desenvolvimento matemático da cinemática inversa.
 
-$$
-{}_{5}^{4}T = 
-\begin{bmatrix}
-c_5             &     -s_5        &         0    &      a_4       \\ 
-s_5 c\alpha_4   &  c_5 c\alpha_4  & -s\alpha_4  & -s\alpha_4 d_5 \\   
-s_5 s\alpha_4   &  c_5 s\alpha_4  &  c\alpha_4  &  c\alpha_4 d_5  \\
-  0             &       0         &        0     &    1            \\
-\end{bmatrix} 
-= 
-\begin{bmatrix}
-c_5    &  -s_5  &  0  &    0   \\ 
- 0     &   0    &  1  &    0   \\   
-- s_5  &  -c_5  &  0  &    0     \\
-  0    &    0   &  0  &    1     \\
-\end{bmatrix} 
-$$
+![](http://latex2png.com/pngs/556aec6c5f68c848f9690c54fcb06003.png)
 
-$$
-{}_{4}^{3}T = 
-\begin{bmatrix}
-c_4           &        -s_4        &      0        &    a_3           \\
-s_4 c\alpha_3 &    c_4 c\alpha_3   &  -s\alpha_3   & -s\alpha_3 d_4   \\
-s_4 s\alpha_3 &    c_4 s\alpha_3   &  c\alpha_3    &   c\alpha_3 d_4  \\
-  0           &         0          &      0        &     1            \\
-\end{bmatrix}
-= 
-\begin{bmatrix}
-c_4  &  -s_4    &   0    &   L_3           \\
-s_4  &   c_4    &   0    &   0   \\
- 0   &    0     &   1    &   0  \\
- 0   &    0     &   0    &   1            \\
-\end{bmatrix}
-$$        
+![](http://latex2png.com/pngs/9160c6c833e995c61651f98577529936.png)
 
-$$
-{}_{3}^{2}T = 
-\begin{bmatrix}
-c_3            &        -s_3       &     0         &  a_2           \\
-s_3 c\alpha_2  &  c_3  c \alpha_2  & - s \alpha_2  & -s\alpha_2 d_3 \\
-s_3 s\alpha_2  &  c_3  s \alpha_2  &  c \alpha_2   & c \alpha_2 d_3 \\
-  0            &          0        &     0         &       1        \\
-\end{bmatrix}
-=
-\begin{bmatrix}
-c_3 & -s_3  &   0  &  L_2 \\
-s_3 &  c_3  &   0  &   0  \\
- 0  &   0   &   1  &   0  \\
- 0  &   0   &   0  &   1  \\
-\end{bmatrix}
-$$ 
+![](http://latex2png.com/pngs/7141c769375d7636fc84c097fedfeae6.png)
 
-$$
-{}_{2}^{1}T =
-\begin{bmatrix}
-c_2             &   -s_2         &     0       &     a_1       \\
-s_2 c\alpha_1   &  c_2 c\alpha_1 &  -s\alpha_1 & -s\alpha_1 d_2 \\
-s_2 s\alpha_1   &  c_2 s\alpha_1 &  c\alpha_1  &  c\alpha_1 d_2 \\
-0               &       0        &      0      &      1         \\
-\end{bmatrix}   
-=
-\begin{bmatrix}
-c_2  &   -s_2  &  0  &     0  \\
-  0  &    0    &  1  &     0  \\
--s_2 &  -c_2   &  0  &     0  \\
-0    &    0    &  0  &     1  \\
-\end{bmatrix}   
-$$
+![](http://latex2png.com/pngs/7141c769375d7636fc84c097fedfeae6.png)
 
+![](http://latex2png.com/pngs/3190d2909e2bfae4f1ecaf27badd05bb.png)
 
-$$
-{}_{1}^{0}T = 
-\begin{bmatrix}
-c_1            &      -s_1       &     0          &         a_0      \\
-s_1 c\alpha_0  &  c_1 c\alpha_0  & -s\alpha_0     &  -s\alpha_0 d_1  \\
-s_1 s\alpha_0  &  c_1 s\alpha_0  &  c\alpha_0     &  c\alpha_0 d_1   \\
-      0        &        0        &       0        &      1           \\
-\end{bmatrix}
-=
-\begin{bmatrix}
-c_1  &  -s_1  &   0   &  0   \\
-s_1  &   c_1  &   0   &  0   \\
-0    &    0   &   1   &  0   \\
-0    &    0   &   0   &  1   \\
-\end{bmatrix}
-$$
-
-\section{Matrizes Intermediárias - Notação Simplificada}
 
 Algumas matrizes serão de grande interesse para desenvolver a álgebra da cinemática inversa, por isso encontra-se as relações entre os sistema de coordenadas final e os intermediários. Para isto, segue o desenvolvimento. 
 
