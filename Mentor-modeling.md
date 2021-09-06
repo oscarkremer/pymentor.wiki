@@ -15,15 +15,14 @@ The direct kinematics is the sub-area of manipulator kinematics responsible to f
 
 * <img src="http://latex2png.com/pngs/713c1780982a4a9328056b38d087aba5.png" alt="drawing" width="500"/>
 
-To encounter the complete transformation matrix T, one can use the vector P and matrix R to create a upper triangular matrix, which the inverse matrix is:
+To encounter the complete transformation matrix T, one can use the vector P and matrix R to create a upper triangular matrix, which its inverse matrix returns:
 
 <img src="http://latex2png.com/pngs/3c78d12c19b59cc15d3b7c371bf8bbd7.png" alt="drawing" width="400"/>
 
-Ao considerar um sistema de coordenadas arbitrário $B$ que tenha a mesma orientação do $A$, ao movimentar $B$ com um ângulo $\gamma$ em $X_A$, com um ângulo $\beta$ em $Y_A$ e um $\alpha$ em $Z_A$, adquire-se então a seguinte matriz equivalente para transformação rotacional:
-
-![](http://latex2png.com/pngs/f63877cc549120fe94fd21ed4e471434.png)
+During the modeling of a robot is of great importance to be familiar with the rotation matrix that can be created considering the angles a frame forms with X, Y and Z axis.  considerar um sistema de coordenadas arbitrário $B$ que tenha a mesma orientação do $A$, ao movimentar $B$ com um ângulo $\gamma$ em $X_A$, com um ângulo $\beta$ em $Y_A$ e um $\alpha$ em $Z_A$, adquire-se então a seguinte matriz equivalente para transformação rotacional:
 
 
+<img src="http://latex2png.com/pngs/f63877cc549120fe94fd21ed4e471434.png" alt="drawing" width="400"/>
 
 Para encontrar a relação de transformação T  deve-se inverter a matriz em questão, encontrando a formulação que segue em (\ref{eq:inversa}).
 
