@@ -1,5 +1,3 @@
-### Kinematics 
-
 In the physics domain, mechanics can be divided in two main areas: kinematics and dynamics. This package approaches only the modeling of the mentor kinematics. The dynamics is of great interest and very useful to build control laws however it depends on the knowing of variables as mass and inertia moment, which are particularly hard to measure or encounter. 
 
 As defined in the book *Introduction to Robotics*, written by John Craig, kinematics is the science of motion that treads the subjects without regard to the force that cause it. One of the main things manipulator kinematics involves is the study of how the locations of the frames in each joint changes robotic mechanism articulates. This study is also related with find ways to related coordinates in the joint space with coordinates in the Cartesian space, which divides kinematics in:
@@ -9,6 +7,21 @@ As defined in the book *Introduction to Robotics*, written by John Craig, kinema
 * Inverse kinematics
 
 #### Direct Kinematics
+
+
+![](http://latex2png.com/pngs/713c1780982a4a9328056b38d087aba5.png)
+
+![](http://latex2png.com/pngs/dbd63a52c47206db09fcad397faf6728.png)
+
+Para encontrar a relação de transformação T  deve-se inverter a matriz em questão, encontrando a formulação que segue em (\ref{eq:inversa}).
+
+![](http://latex2png.com/pngs/3c78d12c19b59cc15d3b7c371bf8bbd7.png)
+
+Ao considerar um sistema de coordenadas arbitrário $B$ que tenha a mesma orientação do $A$, ao movimentar $B$ com um ângulo $\gamma$ em $X_A$, com um ângulo $\beta$ em $Y_A$ e um $\alpha$ em $Z_A$, adquire-se então a seguinte matriz equivalente para transformação rotacional:
+
+![](http://latex2png.com/pngs/f63877cc549120fe94fd21ed4e471434.png)
+
+
 
 Para encontrar a relação de transformação T  deve-se inverter a matriz em questão, encontrando a formulação que segue em (\ref{eq:inversa}).
 
