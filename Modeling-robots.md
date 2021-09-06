@@ -37,6 +37,8 @@ Onde o que fora desenvolvido, a matriz à direita, é definida como:
 
 Por último então, é possível encontrar a relação entre o último sistema de coordenada e o primeira junta rotacional do Mentor, definida em \ref{eq:frame15} e também em relação ao sistema fixo posicionado na parte superior do cilindro da base. 
 
+<img src="http://latex2png.com/pngs/62f7e4562bc71b5063d414cfe0328f8e.png" alt="drawing" width="200"/>
+
 ![](http://latex2png.com/pngs/62f7e4562bc71b5063d414cfe0328f8e.png)
 
 ![](http://latex2png.com/pngs/beb964ba52164a841f98183b4454155d.png)
