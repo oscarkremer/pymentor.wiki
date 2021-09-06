@@ -8,14 +8,14 @@ As defined in the book *Introduction to Robotics*, written by John Craig, kinema
 
 #### Direct Kinematics
 
+<img src="http://latex2png.com/pngs/713c1780982a4a9328056b38d087aba5.png" alt="drawing" width="200"/>
 
-![](http://latex2png.com/pngs/713c1780982a4a9328056b38d087aba5.png)
+<img src="http://latex2png.com/pngs/dbd63a52c47206db09fcad397faf6728.png" alt="drawing" width="200"/>
 
-![](http://latex2png.com/pngs/dbd63a52c47206db09fcad397faf6728.png)
 
 Para encontrar a relação de transformação T  deve-se inverter a matriz em questão, encontrando a formulação que segue em (\ref{eq:inversa}).
 
-![](http://latex2png.com/pngs/3c78d12c19b59cc15d3b7c371bf8bbd7.png)
+<img src="http://latex2png.com/pngs/3c78d12c19b59cc15d3b7c371bf8bbd7.png" alt="drawing" width="200"/>
 
 Ao considerar um sistema de coordenadas arbitrário $B$ que tenha a mesma orientação do $A$, ao movimentar $B$ com um ângulo $\gamma$ em $X_A$, com um ângulo $\beta$ em $Y_A$ e um $\alpha$ em $Z_A$, adquire-se então a seguinte matriz equivalente para transformação rotacional:
 
