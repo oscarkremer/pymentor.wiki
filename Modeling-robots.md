@@ -8,6 +8,8 @@ As defined in the book *Introduction to Robotics*, written by John Craig, kinema
 
 #### Direct Kinematics
 
+The direct kinematics is the sub-area of manipulator kinematics responsible to find position and orientation of each frame of a robotic manipulator in Cartesian space knowing the position in the joint space. 
+
 <img src="http://latex2png.com/pngs/713c1780982a4a9328056b38d087aba5.png" alt="drawing" width="200"/>
 
 <img src="http://latex2png.com/pngs/dbd63a52c47206db09fcad397faf6728.png" alt="drawing" width="200"/>
@@ -47,12 +49,6 @@ Algumas matrizes serão de grande interesse para desenvolver a álgebra da cinem
 
 Onde o que fora desenvolvido, a matriz à direita, é definida como:
 
+#### Inverse Kinematics
 
-Por último então, é possível encontrar a relação entre o último sistema de coordenada e o primeira junta rotacional do Mentor, definida em \ref{eq:frame15} e também em relação ao sistema fixo posicionado na parte superior do cilindro da base. 
-
-<img src="http://latex2png.com/pngs/62f7e4562bc71b5063d414cfe0328f8e.png" alt="drawing" width="200"/>
-
-![](http://latex2png.com/pngs/62f7e4562bc71b5063d414cfe0328f8e.png)
-
-![](http://latex2png.com/pngs/beb964ba52164a841f98183b4454155d.png)
 
