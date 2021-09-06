@@ -19,20 +19,11 @@ To encounter the complete transformation matrix T, one can use the vector P and 
 
 <img src="http://latex2png.com/pngs/3c78d12c19b59cc15d3b7c371bf8bbd7.png" alt="drawing" width="400"/>
 
-During the modeling of a robot is of great importance to be familiar with the rotation matrix that can be created considering the angles a frame forms with X, Y and Z axis.  considerar um sistema de coordenadas arbitrário $B$ que tenha a mesma orientação do $A$, ao movimentar $B$ com um ângulo $\gamma$ em $X_A$, com um ângulo $\beta$ em $Y_A$ e um $\alpha$ em $Z_A$, adquire-se então a seguinte matriz equivalente para transformação rotacional:
-
+During the modeling of a robot is of great importance to be familiar with the rotation matrix that can be created considering the angles a frame forms with X, Y and Z axis.
 
 <img src="http://latex2png.com/pngs/f63877cc549120fe94fd21ed4e471434.png" alt="drawing" width="400"/>
 
-Para encontrar a relação de transformação T  deve-se inverter a matriz em questão, encontrando a formulação que segue em (\ref{eq:inversa}).
-
-
-Ao considerar um sistema de coordenadas arbitrário $B$ que tenha a mesma orientação do $A$, ao movimentar $B$ com um ângulo $\gamma$ em $X_A$, com um ângulo $\beta$ em $Y_A$ e um $\alpha$ em $Z_A$, adquire-se então a seguinte matriz equivalente para transformação rotacional:
-
-
-Que matricialmente pode ser encontrada sua definição por meio do seguinte desenvolvimento que segue:
-
-Ao retirar medidas do robô Mentor encontra-se os parâmetros de Denavit-Hartenberg que seguem, para os eixos que foram posicionados de acordo com a imagem que segue em anexo. (colocar imagem em anexo)
+For the Mentor robotic arm, the Denavit-Hartenberg paremeters are:
 
 | *i* |  alpha(*i-1*)  |  a(*i-1*)  |  d(*i*)  | theta(*i*)  |
 | ------------------- | ------------------- |  -----------------  |  -----------------  |  -----------------  |
@@ -41,12 +32,6 @@ Ao retirar medidas do robô Mentor encontra-se os parâmetros de Denavit-Hartenb
 |  3 |  0º |  L<sub>2</sub> |  0 |  theta<sub>1</sub> |
 |  4 |  0º |  L<sub>3</sub> |  0 |  theta<sub>1</sub> |
 |  5 |  -90º |  0 |  0 |  theta<sub>1</sub> |
-
-<sub>subscript</sub> text.Ao utilizar estes valores na relação \ref{eq:transf} encontra-se as matrizes de transformação do robô, abaixo seguem as mesmas devidamente representadas, uma observação, é que o sistema de coordenada zero fora posicionado junto ao sistema de coordenada 1, e os sistemas 4 e 5 foram posicionados de modo a se sobrepor, com intenção de facilitar o desenvolvimento matemático da cinemática inversa.
-
-Algumas matrizes serão de grande interesse para desenvolver a álgebra da cinemática inversa, por isso encontra-se as relações entre os sistema de coordenadas final e os intermediários. Para isto, segue o desenvolvimento. 
-
-Onde o que fora desenvolvido, a matriz à direita, é definida como:
 
 #### Inverse Kinematics
 
