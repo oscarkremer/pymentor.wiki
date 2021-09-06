@@ -12,6 +12,8 @@ The direct kinematics is the sub-area of manipulator kinematics responsible to f
 
 <img src="http://latex2png.com/pngs/713c1780982a4a9328056b38d087aba5.png" alt="drawing" width="400"/>
 
+
+
 <img src="http://latex2png.com/pngs/dbd63a52c47206db09fcad397faf6728.png" alt="drawing" width="230"/>
 
 
