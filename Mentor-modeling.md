@@ -6,6 +6,8 @@ As defined in the book *Introduction to Robotics*, written by John Craig, kinema
 
 * Inverse kinematics
 
+$$ x = 2^a $$
+
 #### Direct Kinematics
 
 The direct kinematics is the sub-area of manipulator kinematics responsible to find position and orientation of each frame of a robotic manipulator in Cartesian space knowing the position in the joint space. The position and orientation of a frame i can be encountered considering the Denavit-Hartenberg parameters using the following equations:
