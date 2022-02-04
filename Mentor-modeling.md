@@ -6,7 +6,7 @@ As defined in the book *Introduction to Robotics*, written by John Craig, kinema
 
 * Inverse kinematics
 
-$$ x = 2^a $$
+$ x = 2^a $
 
 #### Direct Kinematics
 
